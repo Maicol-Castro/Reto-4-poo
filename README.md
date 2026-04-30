@@ -1,27 +1,28 @@
-# 🍽️ Sistema de Pedidos de Restaurante - POO
+## Reto 4: Sistema de Restaurante (POO)
 
-## 📄 Descripción
+### Descripción
 
-Este proyecto implementa un sistema básico de gestión de pedidos de restaurante utilizando Programación Orientada a Objetos en Python.
+En este reto se extiende un sistema de pedidos de restaurante desarrollado previamente, aplicando principios de Programación Orientada a Objetos como herencia, encapsulamiento y polimorfismo.
 
-Se modelan diferentes tipos de productos del menú (bebidas, entradas y platos principales) a partir de una clase base común, aplicando herencia para reutilizar código y facilitar la extensión del sistema.
-
-Además, se incluye una clase encargada de gestionar los pedidos, permitiendo agregar productos y calcular el total a pagar, con la posibilidad de aplicar descuentos según ciertas condiciones.
+El objetivo es mejorar el diseño del sistema, haciéndolo más modular, reutilizable y cercano a un escenario real.
 
 ---
 
-##  Objetivos
+###  Funcionalidades implementadas
 
-- Aplicar conceptos de Programación Orientada a Objetos
-- Implementar herencia y encapsulamiento
-- Modelar un sistema real de manera estructurada
-- Organizar el código de forma modular y escalable
-
----
-
+- Implementación de **setters y getters** en todas las subclases de productos del menú.
+- Redefinición del método `calculate_total_price()` usando **polimorfismo**, permitiendo aplicar reglas como:
+  - Descuentos en bebidas cuando se incluyen platos principales.
+- Creación de la clase **`Payment`**, que permite manejar diferentes métodos de pago siguiendo el principio de polimorfismo.
+- Organización del código para mejorar claridad y escalabilidad.
 
 ---
 
-## ⚙️ Tecnologías utilizadas
+###  Conceptos aplicados
 
-- Python 3
+- Herencia  
+- Encapsulamiento  
+- Polimorfismo  
+- Reutilización de código  
+- Sobrescritura de métodos  
+
